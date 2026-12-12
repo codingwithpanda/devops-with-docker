@@ -1,18 +1,17 @@
-# DevOps with Docker — 2026
+# DevOps with Docker — Fall 2026 (Part 1: Docker Basics)
 
-Solutions for MOOC.fi DevOps with Docker, Part 1 exercises 1.7–1.16.
+Submission repository for the University of Helsinki MOOC course **DevOps with Docker (Fall 2026)** — Chapter 2 (Part 1).
 
-> Source applications are from [docker-hy/material-applications](https://github.com/docker-hy/material-applications). Each application exercise includes its own build context.
+## Directory Structure
 
-## Exercises
-
-- [1.7 — Image for script](part1/1.7/)
-- [1.8 — Two-line Dockerfile](part1/1.8/)
-- [1.9 — Volumes](part1/1.9/)
-- [1.10 — Ports open](part1/1.10/)
-- [1.11 — Spring](part1/1.11/)
-- [1.12 — Frontend](part1/1.12/)
-- [1.13 — Backend](part1/1.13/)
-- [1.14 — Environment variables](part1/1.14/)
-- [1.15 — Publish to Docker Hub](part1/1.15/)
-- [1.16 — Deploy to cloud](part1/1.16/)
+- `1_07/` — Image for script (`curler`)
+- `1_08/` — Two line Dockerfile (`web-server`)
+- `1_09/` — Bind mount log (`service.log`)
+- `1_10/` — Ports open (`localhost:8080`)
+- `1_11/` — Spring example project
+- `1_12/` — Hello, frontend! (`localhost:5001`)
+- `1_13/` — Hello, backend! (`localhost:8080`)
+- `1_14/` — Environment (`REACT_APP_BACKEND_URL` & `REQUEST_ORIGIN`)
+- `1_15/` — Docker Hub repository: https://hub.docker.com/r/codingwithpanda/devops-docker-1-15
+- `1_16/` — Cloud deployment: https://devops-docker-1-16.onrender.com/
+- `tests/` — Automated verification test scripts
