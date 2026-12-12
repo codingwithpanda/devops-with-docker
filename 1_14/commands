@@ -1,0 +1,4 @@
+docker build -f Dockerfile.frontend -t example-frontend-1-14 ..
+docker build -f Dockerfile.backend -t example-backend-1-14 ..
+docker run -d -p 8080:8080 example-backend-1-14
+docker run -d -p 5001:5001 example-frontend-1-14

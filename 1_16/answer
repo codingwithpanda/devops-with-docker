@@ -1,0 +1,3 @@
+https://devops-docker-1-16.onrender.com/
+
+This application was deployed to Render cloud service using the Docker container image built and pushed to Docker Hub in the previous exercise. The server is running and serving the frontend web application on the configured port.
