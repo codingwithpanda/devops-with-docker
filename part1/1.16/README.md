@@ -1,3 +1,4 @@
-# 1.16 — Cloud deployment
+# Exercise 1.16: Cloud deployment
 
-Live deployed application URL: https://YOUR-DEPLOYED-APP-URL
+Deployed application URL:
+https://devops-docker-1-16.onrender.com/
